@@ -54,5 +54,5 @@ jobs:
           token: NOT_NEEDED
           base: ""
           plugin_leetcode: yes
-          plugin_leetcode_user: rizwan_molla
+          plugin_leetcode_user: rizwanmolla
           plugin_leetcode_sections: solved, skills, recent
