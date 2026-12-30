@@ -41,7 +41,7 @@ I’ve solved **800+ problems on [LeetCode](https://leetcode.com/u/rizwan_molla/
 
 <p align="center">
   <a href="https://github.com/RizwanMolla?tab=overview"><img src="./metrics.plugin.isocalendar.fullyear.svg" alt="GitHub contributions over the past year" width="365" /></a>
-  <a href="https://leetcode.com/u/rizwan_molla/"><img src="./metrics.plugin.leetcode.svg" alt="LeetCode problems solved, skills and recent submissions" width="365" /></a>
+  <a href="https://leetcode.com/u/rizwanmolla/"><img src="./metrics.plugin.leetcode.svg" alt="LeetCode problems solved, skills and recent submissions" width="365" /></a>
 </p>
 
 <picture>
